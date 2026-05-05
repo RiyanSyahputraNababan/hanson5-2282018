@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Page</title>
+</head>
+
+<body>
+
+<h1>About Page</h1>
+
+<p>Ini adalah about page</p>
+
+<!-- Menampilkan data dari Model -->
+<p th:text="${textHello}"></p>
+
+<br>
+
+<a th:href="@{/}">Home</a>
+<a th:href="@{/products}">Produk</a>
+
+</body>
+
+</html>
